@@ -4,6 +4,8 @@ snmp_version
 
 snmp_user
 
+snmp_password
+
 comm_string
 
 jmx_ports
