@@ -1,7 +1,7 @@
 User Guide for Workbook Exporter App
 Overview
 
-The Workbook Exporter App allows users to upload a CSV file, select desired exporters, and process the data. The app will filter the data and generate an output file according to the selected exporter(s).
+The Workbook Exporter App allows users to upload a CSV file, select desired exporters, and process the data. The app will filter the data and generate a YAML output file according to the selected exporter(s) the file is suitable to use with puppet - prometheus pipeline.
 Getting Started
 
     This script builds successfully with render for this repo to your own.
